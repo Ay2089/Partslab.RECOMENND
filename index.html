@@ -291,6 +291,54 @@ img {
   object-fit: contain;
   filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.08)); /* 浮かせる影 */
 }
+
+
+
+  /* =========================================
+   Item Footer & CHECK Button
+   ========================================= */
+.item-footer {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: flex-end; /* PCでは右下に配置（視線の流れに自然な位置） */
+}
+
+.btn-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 200px;
+  padding: 11px 28px;
+  background-color: var(--bg-white);
+  color: var(--text-main);
+  border: 1px solid var(--border-dark);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-check .arrow {
+  transition: transform 0.2s ease;
+}
+
+/* マウスを乗せたときの反転アニメーション */
+.btn-check:hover {
+  background-color: var(--accent-dark);
+  color: var(--bg-white);
+}
+
+.btn-check:hover .arrow {
+  transform: translateX(4px);
+}
+
+
+
+  
 /* =========================================
    Comparison Table & CTA
    ========================================= */
@@ -460,6 +508,14 @@ img {
     padding-top: 0;
   }
 }
+
+  .btn-check {
+    width: 100%;
+  }
+
+
+
+  
   </style>
 </head>
 <body>
@@ -496,6 +552,17 @@ img {
           <div class="col-main-img">
             <img src="2枚目 (46).jpg" alt="ベーシックバギースラックス全身">
           </div>
+
+
+
+        <div class="item-footer">
+          <a href="https://商品01のURL" target="_blank" rel="noopener noreferrer" class="btn-check">
+            <span>CHECK</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+   
+          
 
           <div class="col-sub-imgs">
             <div class="sub-img-box">
